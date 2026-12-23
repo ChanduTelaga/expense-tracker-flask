@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; background: #f4f5f7; color: #1f2933; margin: 0; }
+main { max-width: 32rem; margin: 2rem auto; padding: 1.5rem; background: #fff; border-radius: 8px; }
+form { display: grid; gap: 0.5rem; }
+input, select, button { font: inherit; padding: 0.5rem; }
+button { cursor: pointer; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid #ddd; }
+#error { color: #b00020; }
+footer { margin-top: 1rem; font-size: 0.8rem; color: #616e7c; }

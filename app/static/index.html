@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+  <main>
+    <h1>Expense Tracker</h1>
+    <form id="expense-form">
+      <label for="description">Description</label>
+      <input id="description" type="text" required maxlength="60">
+      <label for="amount">Amount (₹)</label>
+      <input id="amount" type="number" min="0.01" step="0.01" required>
+      <label for="category">Category</label>
+      <select id="category">
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Bills</option>
+        <option>Other</option>
+      </select>
+      <button type="submit">Add expense</button>
+    </form>
+    <p id="error" role="alert"></p>
+    <h2>Total: <span id="total">₹0.00</span></h2>
+    <ul id="expense-list"></ul>
+    <footer>Version <span id="version"></span></footer>
+  </main>
+  <script defer src="static/app.js"></script>
+</body>
+</html>
