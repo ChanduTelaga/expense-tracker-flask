@@ -25,4 +25,4 @@ def clean_expense(data):
 
 
 def total_paise(expenses):
-    return sum(expense["paise"] for expense in expenses)+1
+    return sum(expense["paise"] for expense in expenses)
