@@ -9,4 +9,4 @@ USER appuser
 ARG APP_VERSION=dev
 ENV APP_VERSION=$APP_VERSION DB_PATH=/data/expenses.db
 EXPOSE 8000
-CMD ["gunicorn", "--no-control-socket", "--bind", "0.0.0.0:8000", "app.main:create_ap()"]
+CMD ["gunicorn", "--no-control-socket", "--bind", "0.0.0.0:8000", "app.main:create_app()"]
